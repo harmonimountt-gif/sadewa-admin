@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root { --obsidian: #080808; --deep: #030303; --gold: #d6a63c; --gold-antique: #a77b25; --ivory: #f2e9d8; }
+@theme inline {
+  --color-obsidian: var(--obsidian);
+  --color-deep: var(--deep);
+  --color-gold: var(--gold);
+  --color-antique: var(--gold-antique);
+  --color-ivory: var(--ivory);
+  --font-display: var(--f-display), "Times New Roman", serif;
+  --font-sans: var(--f-body), system-ui, sans-serif;
+}
+html { background: var(--deep); color: var(--ivory); }
+body { font-family: var(--font-sans); }
