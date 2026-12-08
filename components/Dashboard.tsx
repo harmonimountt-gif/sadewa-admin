@@ -47,7 +47,7 @@ function Members({ onLogout }: { onLogout: () => void }) {
     if (r.status === 401) return onLogout();
     const d = await r.json();
     if (d.ok) setData(d);
-    else setErr(d.reason === "upstream" ? "Gagal membaca spreadsheet. Pastikan Apps Script sudah di-deploy ulang versi terbaru." : "Gagal memuat data.");
+    else setErr(d.reason === "upstream" ? "Gagal membaca database." : "Gagal memuat data.");
   }, [page, query, onLogout]);
   useEffect(() => {
     load();
